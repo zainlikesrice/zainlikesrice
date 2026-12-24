@@ -1,19 +1,26 @@
-name: Update year marker
+name: Refresh Formula profile
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 7 * * 1'
+    - cron: '17 7,19 * * *'
 permissions:
   contents: write
+concurrency: formula-profile
 jobs:
-  draw:
+  refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
-      - run: python3 render.py
-      - run: |
-          git add assets/range.svg assets/night.svg assets/activity.svg
+      - name: Collect team totals and render graphics
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORMULA_READ_TOKEN: ${{ secrets.FORMULA_READ_TOKEN }}
+        run: python3 refresh.py
+      - name: Publish changed graphics and accessible text
+        run: |
+          git add README.md assets/period.svg assets/period-small.svg assets/range.svg assets/night.svg
           if ! git diff --cached --quiet; then
-            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Advance year marker'
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh Formula contributions and year marker'
             git push
           fi
