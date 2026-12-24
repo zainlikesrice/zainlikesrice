@@ -54,10 +54,8 @@
 
 <picture>
   <source media="(max-width: 700px)" srcset="./assets/period-small.svg">
-  <img src="./assets/period.svg" width="100%" alt="Mines Formula · September 1 to December 24, 2026">
+  <img src="./assets/period.svg" width="100%" alt="Mines Formula since Sep 2026 · Updated Dec 24, 2026 · 64 commits · 36 PRs opened · 7 PRs reviewed">
 </picture>
-
-<img src="./assets/activity.svg" width="100%" alt="64 commits, 36 pull requests opened and 7 pull requests reviewed in team repositories.">
 
 <details>
 <summary>Text version and pull request links</summary>
@@ -104,7 +102,8 @@ I built a game hub that other teammates can contribute to. I started with a **mu
 
 I replaced MFlap’s browser-only personal best with a shared high score. An **atomic SQLite update** keeps the higher score even when two players finish at the same time.
 
-**Mines Formula · September 1 – December 24, 2026**  
-64 commits · 36 pull requests opened · 7 pull requests reviewed across team repositories.
+**Mines Formula since Sep 2026 · Updated Dec 24, 2026 · 64 commits · 36 PRs opened · 7 PRs reviewed**
+
+Includes verified team activity through Dec 23, 2026 and public team contributions since then.
 
 </details>
