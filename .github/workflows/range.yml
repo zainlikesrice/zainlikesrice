@@ -9,7 +9,7 @@ jobs:
   draw:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: python3 render.py
       - run: |
           git add assets/range.svg assets/night.svg assets/activity.svg
