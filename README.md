@@ -53,8 +53,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="./assets/period-small.svg">
-  <img src="./assets/period.svg" width="100%" alt="Mines Formula since Sep 2026 · Updated Dec 24, 2026 · 64 commits · 36 PRs opened · 7 PRs reviewed">
+  <source media="(max-width: 700px)" srcset="./assets/period-small.svg?v=20261224-64-36-7">
+  <img src="./assets/period.svg?v=20261224-64-36-7" width="100%" alt="Mines Formula since Sep 2026 · Updated Dec 24, 2026 · 64 commits · 36 PRs opened · 7 PRs reviewed">
 </picture>
 
 <details>
