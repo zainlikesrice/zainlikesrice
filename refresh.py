@@ -114,8 +114,8 @@ def build(day,rows,extra):
     md=(ROOT/'README.md').read_text(encoding='utf8')
     version = f'{day:%Y%m%d}-' + '-'.join(map(str, totals))
     block=f'''<picture>
-  <source media="(max-width: 700px)" srcset="./assets/period-small.svg?v={version}">
-  <img src="./assets/period.svg?v={version}" width="100%" alt="{summary}">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/zainlikesrice/zainlikesrice/refs/heads/main/assets/period-small.svg?v={version}">
+  <img src="https://raw.githubusercontent.com/zainlikesrice/zainlikesrice/refs/heads/main/assets/period.svg?v={version}" width="100%" alt="{summary}">
 </picture>
 
 '''
