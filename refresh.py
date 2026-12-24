@@ -112,13 +112,14 @@ def build(day,rows,extra):
     totals=tuple(map(sum,zip(*rows.values())))
     summary=f'Mines Formula since Sep 2026 · Updated {day:%b %d, %Y} · {totals[0]} commits · {totals[1]} PRs opened · {totals[2]} PRs reviewed'
     md=(ROOT/'README.md').read_text(encoding='utf8')
+    version = f'{day:%Y%m%d}-' + '-'.join(map(str, totals))
     block=f'''<picture>
-  <source media="(max-width: 700px)" srcset="./assets/period-small.svg">
-  <img src="./assets/period.svg" width="100%" alt="{summary}">
+  <source media="(max-width: 700px)" srcset="./assets/period-small.svg?v={version}">
+  <img src="./assets/period.svg?v={version}" width="100%" alt="{summary}">
 </picture>
 
 '''
-    md,n=re.subn(r'<picture>\s*<source [^>]*period-small\.svg">.*?(?=<details>)',block,md,flags=re.S)
+    md,n=re.subn(r'<picture>\s*<source [^>]*period-small\.svg(?:\?v=[0-9-]+)?">.*?(?=<details>)',block,md,flags=re.S)
     if n!=1: raise ValueError('Expected one statistics section')
     note='Includes accessible private activity.' if extra else 'Includes verified team activity through Dec 23, 2026 and public team contributions since then.'
     md,n=re.subn(r'\*\*Mines Formula [^\n]*\*\*.*?(?=</details>)',f'**{summary}**\n\n{note}\n\n',md,flags=re.S)
