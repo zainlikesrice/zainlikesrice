@@ -53,8 +53,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/zainlikesrice/zainlikesrice/refs/heads/main/assets/period-small.svg?v=20261230-65-37-7">
-  <img src="https://raw.githubusercontent.com/zainlikesrice/zainlikesrice/refs/heads/main/assets/period.svg?v=20261230-65-37-7" width="100%" alt="Mines Formula since Sep 2026 · Updated Dec 30, 2026 · 65 commits · 37 PRs opened · 7 PRs reviewed">
+  <source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/zainlikesrice/zainlikesrice/refs/heads/main/assets/period-small.svg?v=20261231-66-39-7">
+  <img src="https://raw.githubusercontent.com/zainlikesrice/zainlikesrice/refs/heads/main/assets/period.svg?v=20261231-66-39-7" width="100%" alt="Mines Formula since Sep 2026 · Updated Dec 31, 2026 · 66 commits · 39 PRs opened · 7 PRs reviewed">
 </picture>
 
 <details>
@@ -102,7 +102,7 @@ I built a game hub that other teammates can contribute to. I started with a **mu
 
 I replaced MFlap’s browser-only personal best with a shared high score. An **atomic SQLite update** keeps the higher score even when two players finish at the same time.
 
-**Mines Formula since Sep 2026 · Updated Dec 30, 2026 · 65 commits · 37 PRs opened · 7 PRs reviewed**
+**Mines Formula since Sep 2026 · Updated Dec 31, 2026 · 66 commits · 39 PRs opened · 7 PRs reviewed**
 
 Includes verified team activity through Dec 23, 2026 and public team contributions since then.
 
